@@ -1,0 +1,1 @@
+[Link to Guidelines](https://github.com/SimonBrunzell/flask_portfolio/blob/main/CONTRIBUTING.md)
