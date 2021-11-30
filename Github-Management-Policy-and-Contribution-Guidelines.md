@@ -1,4 +1,3 @@
-# Contribution Guidelines
 ## Table of Contents 
 - [Our Policy](#overall-policy)
 - [Instructions](#instructions)
