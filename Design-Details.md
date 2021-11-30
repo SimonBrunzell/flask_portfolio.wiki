@@ -1,6 +1,6 @@
 # Wire Frames
 
-![WireFrame1]("file:///C:/Users/simon/OneDrive/Pictures/WebsiteLayoutColorScheme.png")
+![WireFrame1](file:///C:/Users/simon/OneDrive/Pictures/WebsiteLayoutColorScheme.png)
 
 This was our first wireframe. It contains the general color palette for our website, as well as the base layout that is planned to continue throughout the website. The brown color palette was chosen to give our website a professional feel, to help keep our users studious, and content with the aesthetics.
 
