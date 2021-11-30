@@ -12,5 +12,3 @@ This is our second wireframe. It's a specific study page utilizing the flashcard
 ![WireFrame3](https://www.figma.com/file/hwp2qegWtv8hqEqRNXppXD/Untitled?node-id=0%3A1)
 
 This is our third wireframe. It's depicting our study page, in the test format. A format in which users will have to write out answers fully as opposed to answering mentally or verbally. Depicting a testing format similar to what students may actually encounter in school.
-
-https://files.slack.com/files-pri/TUDAF53UJ-F02PMR7FZK2/studycardlayout.png
