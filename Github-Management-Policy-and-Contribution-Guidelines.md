@@ -10,7 +10,7 @@ In order to achieve both these goals, pull requests will be used. Members will c
 
 These pull requests will be sent to the Github Admin for review. In the event that the changes made are proper and useful, they will be merged to the main branch. Members will also have to resolve any merge conflicts that occur as described below. 
 
-Commits will also be used in select cases that involve very minor additions or changes to README and other minor markdown files. However, they will be secondary to the primary policy of branching off main and then sending the Github Admin pull requests to be merged. 
+Commits will also be used in select cases that involve very minor additions or changes to README and other minor markdown files. When commits are used, the contributor should first commit in IntelliJ, and then pull from the repository, and finally push. However, commits  will be secondary to the primary policy of branching off main and then sending the Github Admin pull requests to be merged. 
 
 ## Instructions
 ### Commits
