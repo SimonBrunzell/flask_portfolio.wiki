@@ -6,3 +6,18 @@ Each item we need to work on is created as an issue which can be commented on an
 
 Each issue will have labels displaying the week that the issue was worked on. This is a good way of showing the progress we have completed over the weeks and could show us when we have been more or less productive with our work.
 
+BrainWrite: 
+Studying (quizlet ish)
+Put questions and answers in a database
+Covering a variety of subjects like; 
+biology, english, civics, history ect. 
+Study methods
+Flash cards
+FRQ’s
+Short answer questions
+Incorporate games into studying
+Quizlet meteor game
+When you get an answer right you can destroy a meteor, try to answer questions as fast as you can
+Tik-tac-toe
+Get to put an x or o when you get a question right
+
