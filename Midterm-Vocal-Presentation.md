@@ -46,3 +46,15 @@ Lossy compression involves some data being lost in the compression process in or
 ### Definition
 Metadata is data that provides information about some other data. For example, metadata for an image could include the photographer, the type of image (png, jpg), file size, etc. Metadata does not provide information about the content of the data itself. 
 
+# Application in PBL
+
+Metadata was used in trimester 1 for the RGB lab, in which information was provided about the file size, format, source, etc. 
+
+```
+<div>{{image.file}}</div>
+<div>{{image.format}}</div>
+<div>{{image.size}}</div>
+<div>{{image.label}}</div>
+<div>{{image.source}}</div>
+```
+
