@@ -1,1 +1,48 @@
-.
+# Data
+## Binary/Hexadecimal
+### Definition
+Binary is a number system that uses 2 as its base, as opposed to decimal with 10. This means that the only possible values are 1 and 0. Binary is how computers communicate with each other at the lowest level. 
+
+Hexadecimal is a number system that uses 16 as its base, which means that a single digit in hexadecimal can be 0-9 and then a-f, allowing 16 possible values for each digit. Hexadecimal is typically used for color codes. 
+
+### Application in PBL
+
+There are several places in which hexadecimal is used for color codes in our project:
+```
+.light-theme {
+    --bg-color: #cfb8b0;
+    --main-color: #64483f;
+    --secondary-color: #fed2b9;
+    --tertiary-color: #A67B5B;
+    background-color: var(--bg-color)
+}
+.dark-theme {
+    --bg-color: #8e6e64;
+    --main-color: #fed2b9;
+    --secondary-color: #64483f;
+    --tertiary-color: #B87333;
+    background-color: var(--bg-color)
+}
+```
+## Bit
+### Definition
+A bit is simply one digit in binary. A bit can be either a 1 or a 0. 
+
+## Nibble
+### Definition
+A nibble is 4 bits, or half a byte. Since it is 4 bits, it can also be represented as one hexadecimal digit. 
+
+## Byte
+### Definition
+A byte is 8 bits. A byte can represent various characters, as well as numbers between 0 and 255. Bytes are typically used as a measure for storage and file size (Megabyte, Gigabyte). 
+
+## Lossless/Lossy compression
+### Definition
+Lossless compression is a form of compression in which the original file/data remains as it is. Once the compressed data has been received, the recipient can then decompress it to view all of the original data with no loss of data. 
+
+Lossy compression involves some data being lost in the compression process in order to compress the data even more and thus increase transfer speeds. Lossy compression permanently deletes data. 
+
+## Meta Data
+### Definition
+Metadata is data that provides information about some other data. For example, metadata for an image could include the photographer, the type of image (png, jpg), file size, etc. Metadata does not provide information about the content of the data itself. 
+
