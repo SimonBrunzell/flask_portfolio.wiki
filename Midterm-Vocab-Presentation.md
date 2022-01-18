@@ -58,3 +58,15 @@ Metadata was used in trimester 1 for the RGB lab, in which information was provi
 <div>{{image.source}}</div>
 ```
 
+# Computing
+## Computer Network
+### Definition
+
+A computer network is a group of computers that communicate with each other and exchange information and resources. Computer networks are essential to all functions of the internet, such as emailing, websites, etc. 
+
+## Parallel/Distributed Computing
+### Definition
+
+Parallel computing occurs when a processor splits a task into several, independent tasks that can be accomplished simultaneously in order to finish the larger task. This is opposed to sequential computing, when the various sub-tasks are done one after another. In parallel computing, the total time is the time it takes to accomplish the longest task. 
+
+Distributed computing occurs when multiple computers/processors share resources (processing power, data) in order to accomplish a task. Even though various processors are used, they operate as a single system. 
