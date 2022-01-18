@@ -57,7 +57,9 @@ Metadata was used in trimester 1 for the RGB lab, in which information was provi
 <div>{{image.label}}</div>
 <div>{{image.source}}</div>
 ```
+Runtime:
 
+![](https://i.imgur.com/bgGeKR2.png)
 # Computing
 ## Computer Network
 ### Definition
