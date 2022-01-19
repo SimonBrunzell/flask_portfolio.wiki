@@ -27,7 +27,9 @@ There are several places in which hexadecimal is used for color codes in our pro
 ## Bit
 ### Definition
 A bit is simply one digit in binary. A bit can be either a 1 or a 0. 
-
+### Application in PBL
+Bits were used as part of the binary minilab in trimester 1. 
+![](https://i.imgur.com/71nPo4T.png)
 ## Nibble
 ### Definition
 A nibble is 4 bits, or half a byte. Since it is 4 bits, it can also be represented as one hexadecimal digit. 
