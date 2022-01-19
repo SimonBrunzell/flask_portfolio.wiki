@@ -1,3 +1,30 @@
+Binary: A base 2 number system that solely utilizes the numbers 1 and 0 
+Hexadecimal: A base 16 number system that is used to simplify binary
+Bit: a binary unit and the smallest unit that a computer utilizes, either being on or off, 1 or 0
+Nibble: four binary digits, equivalent to 1/8th of a byte
+Byte: 8 binary digits otherwise known as 8 bits
+
+Data: information that has been converted into a form that is efficient for its transfering 
+Data Abstraction: Data abstraction is the simplifying of data, allowing for a clear and concise display of information, having kept all unnecessary or overwhelming information hidden
+
+Lossless Compression: is the conversion of data into a more compact size to be more easily transferred, in a way that maintains and preserves all data and can be converted back without the loss of information
+Lossy Compression: is the conversion of data into a more compact and efficient form, that involves the loss of some information, not all information is retained or can be retrieved when converted back
+
+MetaData: data about data, the summary of basic data about data
+
+Computer Network: the connection of at least 2 computers in order to share information electronically
+Parallel Computing: the processing of information simultaneously in smaller modular fragments in order to more quickly process a larger piece of data
+Distributed Computing: fragments of software that are running on multiple computers but all work together 
+
+Protocol: The standards set for sending and receiving data in order to make for more efficient and successful transmission of data
+TCP: Transmission Control Protocol, a protocol that sents the standards for the sending of data within a computer network
+IP: Internet Protocol, the overarching set of standards for sending and receiving data on the internet, IP addresses t provide directions for where data should be sent
+HTTP: HyperText Transfer Protocol, a protocol used for sending data on the internet, it establishes connections with servers and allows for the sending of HTTP files
+GET: a command that allows for the retrievemnt of data from a server
+POST: a command used to send data to a server in order to transfer or update a piece of data
+
+
+
 **Web API, REST, FETCH, Async, Request, Response**
 
 ***
