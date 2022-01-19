@@ -84,3 +84,21 @@ Distributed computing occurs when multiple computers/processors share resources 
 
 A protocol is a pre-agreed set of rules that help define how data will be sent over the internet. For example, HTTP, IP, TCP, etc. 
 
+## TCP
+### Definition
+
+TCP Stands for Transmission Control Protocol. It is the most commonly used protocol on the transport layer of the OSI Model. TCP makes sure that the data has been properly transmitted. It does this by creating a connection between server and client before sending the data packets. TCP also involves error checking, which means damaged or missing packets are re-sent.
+
+## IP
+### Definition
+IP stands for internet protocol and is the basis of the modern internet. IP is on the Internet Layer of the OSI Model. This is where IP addresses come from. IP Addresses are how servers and clients are identified on the internet in order to exchange information. Every device on the internet has an IP address which is how it receives information and how it sends information to other devices. Every packet on the internet has the IP address of the sending and receiving device. IP is also involved in encapsulation of data into packets in order to be transported. 
+
+## HTTP
+### Definition
+HTTP, or HyperText Transfer Protocol, is the predominant protocol on the Application layer of the OSI model. HTTP is what allows users to request web pages from a web server and what allows those servers to send the data back to the client. HTTP transfers hypertext between clients and users. HTTP has various methods, such as GET and POST, to allow requesting data and updating data respectively. 
+
+### Application in PBL
+
+HTTP and its methods have been used in all APIs in our project. 
+
+![](https://i.imgur.com/JkAW0ey.png)
