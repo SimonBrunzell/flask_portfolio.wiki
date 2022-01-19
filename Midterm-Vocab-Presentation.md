@@ -29,7 +29,8 @@ There are several places in which hexadecimal is used for color codes in our pro
 A bit is simply one digit in binary. A bit can be either a 1 or a 0. 
 ### Application in PBL
 Bits were used as part of the binary minilab in trimester 1. 
-![](https://i.imgur.com/71nPo4T.png)
+
+![](https://i.imgur.com/5Xt3Xq1.png)
 ## Nibble
 ### Definition
 A nibble is 4 bits, or half a byte. Since it is 4 bits, it can also be represented as one hexadecimal digit. 
@@ -74,3 +75,12 @@ A computer network is a group of computers that communicate with each other and 
 Parallel computing occurs when a processor splits a task into several, independent tasks that can be accomplished simultaneously in order to finish the larger task. This is opposed to sequential computing, when the various sub-tasks are done one after another. In parallel computing, the total time is the time it takes to accomplish the longest task. 
 
 Distributed computing occurs when multiple computers/processors share resources (processing power, data) in order to accomplish a task. Even though various processors are used, they operate as a single system. 
+
+# Protocols
+
+## Protocol 
+
+### Definition
+
+A protocol is a pre-agreed set of rules that help define how data will be sent over the internet. For example, HTTP, IP, TCP, etc. 
+
