@@ -102,3 +102,43 @@ HTTP, or HyperText Transfer Protocol, is the predominant protocol on the Applica
 HTTP and its methods have been used in all APIs in our project. 
 
 ![](https://i.imgur.com/JkAW0ey.png)
+
+## Class
+### Definition
+A class is a code template or a blueprint which is used for creating objects. Classes provide initial values for the program that you may be running.
+
+## Attribute
+### Definition
+An Attribute is data that is stored inside of a class or an instance. Attributes represent states or qualities of the class or method.
+
+## Method
+### Definition
+A method is a programmed procedure that is defined as part of a class. Methods can be included in any object of that class. They can also be invoked/called at any point in the program, and reused to save time rewriting the same code.
+
+## Object
+### Definition
+An object is an abstract data type that can contain different attributes. Objects have a state, which is the data, and a behavior, which is based on code.
+ 
+## Procedures/Functions
+### Definition
+A procedure or a function is a block of code that can be called to at any point in a program to be ran. Functions can be very long sections of code that can be iterated at any time with just 1 line of code.
+
+## Data/Procedural Abstraction
+### Definition
+Data abstraction is a filter of sorts that will only focus on the relevant attributes in an object while filtering out the extra/unnecessary attributes.
+
+Procedural abstraction is when you write a procedure that will do nothing more or less than exactly what it's told to do. This is abstraction because the procedure does not focus on irrelevant info such as what might happen after the procedure and if it will create errors, and will just run the procedure.
+
+## Sort
+### Definition
+Sort is a process that will reorganize items into a specified order.
+
+## Search - Linear/Binary
+### Definition
+A linear search which individually look through each index from left to right order until it finds what it's looking for. Generally, this is considered a very basic and inefficient search method.
+
+A binary search will continually divide the length of the index in two to divide up the work it needs to do, and eventually it will stop dividing once it finds the term. This is more efficient than a linear search.
+
+## Blueprints
+### Definition
+A blueprint is a guide or an outline for a software to follow to guide the process you are trying to run.
