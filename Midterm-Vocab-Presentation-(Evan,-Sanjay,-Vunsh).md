@@ -143,70 +143,70 @@ A binary search will continually divide the length of the index in two to divide
 ### Definition
 A blueprint is a guide or an outline for a software to follow to guide the process you are trying to run.
 
-##GET
+## GET
 
-###Definition
+### Definition
 
 A Command often used to get data from a web server.
 
-###PBL Usage
+### PBL Usage
 
 Get was a command used in our PBL to gather weather data in trimester 1.
 ![](https://cdn.discordapp.com/attachments/843969414377504818/933827715449110639/unknown.png)
 
-##POST
+## POST
 
-###Definition
+### Definition
 
 Post is a command used to send data to a server.
 
-###PBL Usage
+### PBL Usage
 
 POST was commonly used to set up our pages in our website with flask.
 ![](https://cdn.discordapp.com/attachments/843969414377504818/933827830104588348/unknown.png)
 
-##MVC
+## MVC
 
-###Definition
+### Definition
 
 MVC is an acronym that stands for Model, View, and Control. It is a design pattern that describes the relationship between user interfaces (terminal, websites, code) and databases. For example, you will use MVC to create tables and manage elements in a database.
 
-##CRUD
+## CRUD
 
-###Definition
+### Definition
 
 CRUD is another acronym that refers to the direct commands of operating a database: Create, Read, Update, and Delete. When interacting with a database, a user is often using these commands.
 
-##FETCH
+## FETCH
 
-###Definition
+### Definition
 
 Fetch refers to the act of accessing resources asynchronously across a network. In other words, Fetch is a method to gather data asynchronously.
 
-##ASYNC
+## ASYNC
 
-###Definition
+### Definition
 
 Async allows methods to operate asynchronously, speeding up runtime and efficiency tremendously. An example of asynchronous programming can be found in node js, where async is a commonly used keyword that is able to resolve promises easily.
 
-##REST
+## REST
 
-###Definition
+### Definition
 
 REST is an acronym that stands for Representational state transfer, and is software architectural style used as a foundation for websites. This term is commonly referred to with RESTful API’s, which follow this framework.
 
-##API/LIBRARY
+## API/LIBRARY
 
-###Definition
+### Definition
 
 An API is an acronym that stands for Application Programming Interface. APIs allow data to be fetched from web pages, apps, and much more. Libraries is a collection of resources used in modern programming languages, and many libraries serve the purpose of making communication with API’s simpler.
 
-###PBL Example
+### PBL Example
 
 This block of code interacts with a weather API using the requests library with python. It returns the weather data of a supplied longitude and latitude.
 
-##OOP
+## OOP
 
-###Definition
+### Definition
 
 OOP stands for Object Oriented Programming. It is a computer programming model that is specifically based on objects, or abstract data. Many coding languages today are Object Oriented programming languages.
