@@ -31,6 +31,7 @@ A bit is simply one digit in binary. A bit can be either a 1 or a 0.
 Bits were used as part of the binary minilab in trimester 1. 
 
 ![](https://i.imgur.com/5Xt3Xq1.png)
+![](https://i.imgur.com/nr3pW42.png)
 ## Nibble
 ### Definition
 A nibble is 4 bits, or half a byte. Since it is 4 bits, it can also be represented as one hexadecimal digit. 
@@ -102,6 +103,7 @@ HTTP, or HyperText Transfer Protocol, is the predominant protocol on the Applica
 HTTP and its methods have been used in all APIs in our project. 
 
 ![](https://i.imgur.com/JkAW0ey.png)
+![](https://i.imgur.com/ekrTTle.png)
 
 ## Class
 ### Definition
@@ -163,6 +165,10 @@ Post is a command used to send data to a server.
 ### PBL Usage
 
 POST was commonly used to set up our pages in our website with flask.
+POST was also used on several of the forms in order to send data and update the page with that data. 
+
+![](https://i.imgur.com/zzvYgRp.png)
+![](https://i.imgur.com/cWvf3oA.png)
 ![](https://cdn.discordapp.com/attachments/843969414377504818/933827830104588348/unknown.png)
 
 ## MVC
