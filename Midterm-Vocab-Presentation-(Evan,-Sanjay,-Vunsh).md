@@ -229,8 +229,6 @@ OOP stands for Object Oriented Programming. It is a computer programming model t
 
 ### Application in PBL
 OOP was used in the model for the database in order to define the fields and the behavior of the database. It was also used in the palindrome algorithm. 
-<details>
-<summary>Show Code</summary>
+
 ![](https://i.imgur.com/quFo4nM.png)
 ![](https://i.imgur.com/yBFVCud.png)
-</details>
