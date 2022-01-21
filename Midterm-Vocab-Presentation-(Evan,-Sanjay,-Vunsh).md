@@ -175,7 +175,16 @@ POST was also used on several of the forms in order to send data and update the 
 
 ### Definition
 
-MVC is an acronym that stands for Model, View, and Control. It is a design pattern that describes the relationship between user interfaces (terminal, websites, code) and databases. For example, you will use MVC to create tables and manage elements in a database.
+MVC is an acronym that stands for Model, View, and Controller. It is a design pattern that describes the relationship between user interfaces (terminal, websites, code) and databases. For example, you will use MVC to create tables and manage elements in a database.
+
+The Model part refers to the structure of the application, the backend. In our project, this is the main.py file. The model defines the data that the application should contain. 
+
+The View is the frontend, the UI. The view part is what the user sees and interacts with. 
+
+The Controller manages the user input and updates the model.
+
+![](https://i.imgur.com/nJaE3aa.png)
+![](https://i.imgur.com/h9VxqzI.png)
 
 ## CRUD
 
