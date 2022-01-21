@@ -141,6 +141,7 @@ A linear search which individually look through each index from left to right or
 
 A binary search will continually divide the length of the index in two to divide up the work it needs to do, and eventually it will stop dividing once it finds the term. This is more efficient than a linear search.
 
+![](https://i.imgur.com/gNmFzCa.png)
 ## Blueprints
 ### Definition
 A blueprint is a guide or an outline for a software to follow to guide the process you are trying to run.
@@ -225,3 +226,11 @@ This block of code interacts with a weather API using the requests library with 
 ### Definition
 
 OOP stands for Object Oriented Programming. It is a computer programming model that is specifically based on objects, or abstract data. Many coding languages today are Object Oriented programming languages.
+
+### Application in PBL
+OOP was used in the model for the database in order to define the fields and the behavior of the database. It was also used in the palindrome algorithm. 
+<details>
+<summary>Show Code</summary>
+![](https://i.imgur.com/quFo4nM.png)
+![](https://i.imgur.com/yBFVCud.png)
+</details>
